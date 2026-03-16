@@ -1,0 +1,138 @@
+// LATIHAN JAVASCRIPT FUNDAMENTAL
+// Array, Function, If-Else, Callback,
+// setTimeout, Promise
+
+// ===============================
+// SOAL 1
+// ===============================
+// Buat function cekFilm(judul)
+// Gunakan includes()
+// Jika film ada tampilkan "Film ditemukan"
+// Jika tidak ada tampilkan "Film tidak ditemukan"
+
+const film = ["Avengers", "Spiderman", "Batman", "Joker"]
+
+
+
+// ===============================
+// SOAL 2
+// ===============================
+// Buat function cariKota(namaKota)
+// Gunakan indexOf()
+// Jika kota ditemukan tampilkan
+// "Kota ditemukan di index ke ..."
+// Jika tidak tampilkan "Kota tidak ditemukan"
+
+const kota = ["Jakarta", "Semarang", "Surabaya", "Bandung"]
+
+
+
+// ===============================
+// SOAL 3
+// ===============================
+// Buat function totalProduk()
+// Tampilkan jumlah produk menggunakan length
+
+const produk = ["Laptop", "Mouse", "Keyboard", "Monitor"]
+
+
+
+// ===============================
+// SOAL 4
+// ===============================
+// Buat function angkaBesar()
+// Tampilkan angka yang lebih dari 15
+
+const angka = [5, 10, 15, 20, 25]
+
+
+
+// ===============================
+// SOAL 5
+// ===============================
+// Buat function prosesPesanan(callback)
+//
+// Tampilkan:
+// "Pesanan diproses"
+//
+// Setelah itu jalankan callback
+//
+// Buat juga function selesai()
+// yang menampilkan:
+// "Pesanan selesai"
+
+
+
+// ===============================
+// SOAL 6
+// ===============================
+// Buat function loadingData()
+//
+// Tampilkan:
+// "Loading..."
+//
+// Gunakan setTimeout 2 detik
+//
+// Setelah itu tampilkan:
+// "Data berhasil dimuat"
+
+
+
+// ===============================
+// SOAL 7
+// ===============================
+// Buat function cekPassword(password)
+//
+// Gunakan includes()
+//
+// Jika password ada tampilkan:
+// "Login berhasil"
+//
+// Jika tidak tampilkan:
+// "Password salah"
+
+const passwordBenar = ["12345", "admin123", "qwerty"]
+
+
+
+// ===============================
+// SOAL 8
+// ===============================
+// Buat function cekStok(stok)
+//
+// Gunakan Promise
+//
+// Jika stok > 0
+// resolve("Stok tersedia")
+//
+// Jika stok = 0
+// reject("Stok habis")
+
+
+
+// ===============================
+// SOAL 9
+// ===============================
+// Buat function ambilProduk()
+//
+// Gunakan Promise + setTimeout 2 detik
+//
+// Return data:
+// ["Laptop", "Mouse", "Keyboard"]
+
+
+
+// ===============================
+// SOAL 10
+// ===============================
+// Buat function orderMenu(namaMenu)
+//
+// Gunakan includes()
+//
+// Jika menu ada tampilkan:
+// "Pesanan sedang dibuat"
+//
+// Jika tidak tampilkan:
+// "Menu tidak tersedia"
+
+const menu = ["Nasi goreng", "Mie ayam", "Bakso"]
